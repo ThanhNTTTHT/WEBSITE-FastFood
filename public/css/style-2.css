@@ -1,0 +1,65 @@
+.single-line-text {
+    white-space: nowrap;       /* Không cho phép xuống dòng */
+    overflow: hidden;          /* Ẩn phần nội dung thừa */
+    text-overflow: ellipsis;   /* Thêm dấu "..." nếu nội dung bị cắt */
+    width: 170px;              /* Đặt chiều rộng để nội dung bị cắt nếu vượt quá */
+    color: rgb(255, 0, 0);
+    text-align: center;
+}
+  a{
+    text-decoration: none;
+    color: rgb(255, 0, 0);
+    font-weight: 700;
+  }
+
+.img {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 15px;
+  margin-bottom: 20px;
+}
+
+
+.img img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: cover; /* This will ensure the image scales proportionally and fills the container */
+}
+
+.price-label {
+  margin-top: 15px;
+  font-size: 18px;
+  color: red;
+}
+
+.button-group {
+  display: flex;
+  justify-content: space-between;
+}
+
+.burgerttt span {
+  display: inline-block;
+  animation: wiggle 0.5s infinite alternate;
+}
+.burgerttt span:nth-child(odd) { animation-delay: 0.1s; }
+.burgerttt span:nth-child(even) { animation-delay: 0.2s; }
+.exit {
+  display: inline-block;
+  padding: 10px 20px;
+  background-color: #f1f1f1;
+  text-decoration: none;
+  color: #000;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.exit:hover {
+  background-color: #ddd;
+}
+
+@keyframes wiggle {
+  0% { transform: rotate(-5deg); }
+  100% { transform: rotate(5deg); }
+}

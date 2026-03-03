@@ -1,0 +1,143 @@
+#item {
+  background-color: white;
+  height: 380px;
+  margin: auto;
+  margin-bottom: 30px;
+  margin-right: 10px;
+  margin-top: 30px;
+  border-radius: 5px;
+  border: 1px solid pink;
+}
+
+.price-label {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 10px;
+}
+
+.original-price {
+  font-size: 14px;
+  color: gray;
+  text-decoration: line-through;
+  margin: 0;
+}
+
+.special-price {
+  font-size: 20px;
+  font-weight: bold;
+  color: #e53935;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin-top: 8px;
+  margin-bottom: 5px;
+}
+
+.discount-percent {
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: bold;
+  padding: 4px 10px;
+  border-radius: 4px;
+  background-color: #b71c1c;
+  display: inline-block;
+  min-width: 50px;
+  text-align: center;
+}
+
+.single-line-text {
+  text-align: center;
+  margin-top: 20px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  width: 100%;
+}
+
+.single-line-text a {
+  display: inline-block;
+  max-width: 100%;
+  font-weight: bold;
+  color: #FF6600;
+}
+
+@media (max-width: 992px) {
+  .button-group button {
+    font-size: 11px;
+    /* Giảm kích thước chữ */
+    padding: 5px 3px;
+    /* Giảm khoảng padding */
+  }
+}
+
+@media (max-width: 915px) {
+  .button-group button {
+    font-size: 10px;
+    /* Giảm kích thước chữ */
+    padding: 5px 2px;
+    /* Giảm khoảng padding */
+  }
+}
+
+@media (max-width: 768px) {
+  .button-group button {
+    font-size: 15px;
+    /* Giảm kích thước chữ */
+    padding: 5px 10px;
+    /* Giảm khoảng padding */
+  }
+
+  #item {
+    background-color: white;
+    height: max-content;
+    margin: auto;
+    margin-bottom: 30px;
+    margin-right: 10px;
+    margin-top: 30px;
+    border-radius: 5px;
+    border: 1px solid pink;
+  }
+}
+
+@media (max-width: 500px) {
+  .button-group button {
+    font-size: 10px;
+    /* Giảm kích thước chữ */
+    padding: 5px 10px;
+    /* Giảm khoảng padding */
+  }
+
+  #item {
+    background-color: white;
+    height: max-content;
+    margin: auto;
+    margin-bottom: 30px;
+    margin-right: 10px;
+    margin-top: 30px;
+    border-radius: 5px;
+    border: 1px solid pink;
+  }
+}
+
+@media (max-width: 300px) {
+  .button-group button {
+    font-size: 5px;
+    /* Giảm kích thước chữ */
+    padding: 5px 5px;
+    /* Giảm khoảng padding */
+  }
+
+  #item {
+    background-color: white;
+    height: max-content;
+    margin: auto;
+    margin-bottom: 30px;
+    margin-right: 10px;
+    margin-top: 30px;
+    border-radius: 5px;
+    border: 1px solid pink;
+  }
+}

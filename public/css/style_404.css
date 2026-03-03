@@ -1,0 +1,34 @@
+body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #f8f9fa;
+    text-align: center;
+}
+.error-title {
+    font-size: 100px;
+    color: #dc3545;
+}
+.error-message {
+    font-size: 24px;
+    margin: 20px 0;
+}
+.back-link {
+    margin-top: 20px;
+    font-size: 18px;
+}
+.exit {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #f1f1f1;
+    text-decoration: none;
+    color: #000;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.exit:hover {
+    background-color: #ddd;
+}

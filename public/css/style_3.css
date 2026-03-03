@@ -1,0 +1,74 @@
+.carousel-inner{
+    border-radius: 15px;
+}
+
+.container-fluid{
+    background-color: rgb(255, 0, 0);
+    height: max-content;
+}
+
+.original-price{
+    text-decoration: line-through;
+    color: gray;
+}
+
+.discount-percent{
+    font-size: 14px;
+    padding: 10px 5px;
+    border-radius: 5px;
+}
+.price-label {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 10px;
+}
+
+.original-price {
+    font-size: 14px;
+    color: gray;
+    text-decoration: line-through;
+    margin: 0;
+}
+.special-price {
+    font-size: 20px;
+    font-weight: bold;
+    color: #e53935;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin-top: 8px;
+    margin-bottom: 5px;
+}
+
+.discount-percent {
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: bold;
+    padding: 4px 10px; 
+    border-radius: 4px;
+    background-color: #b71c1c; 
+    display: inline-block;
+    min-width: 50px; 
+    text-align: center;
+}
+.single-line-text {
+    text-align: center;
+    margin-top: 10px;
+    white-space: nowrap; 
+    overflow: hidden; 
+    text-overflow: ellipsis; 
+    width: 100%;
+}
+
+.single-line-text a {
+    display: inline-block;
+    max-width: 100%;
+    font-weight: bold;
+    color: #ff0000;
+}
+
+
+ 

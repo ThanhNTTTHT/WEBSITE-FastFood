@@ -1,0 +1,140 @@
+/* Đảm bảo chiều cao tối thiểu của trang là 100% */
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+/* Wrapper cho toàn bộ nội dung và footer */
+.wrapper {
+    min-height: 50vh; /* Đảm bảo chiều cao tối thiểu của trang là chiều cao của màn hình */
+    display: flex;
+    flex-direction: column;
+}
+
+/* Nội dung chính sẽ đẩy footer xuống */
+.content {
+    flex: 1;
+}
+/* END */
+
+/* NAV */
+.nav-link .nav-title {
+    color: white;
+    font-weight: 600;
+}
+
+/* Quảng cáo */
+.carousel-inner {
+    margin-top: 10px;
+}
+
+/* END */
+
+/* Body */
+.body {
+    position: relative;
+}
+
+.contact {
+    position: fixed;
+    right: 2.6rem;
+}
+
+.contact .inner-contact {
+    background-color: white;
+    font-size: 14px;
+    width: 80px;
+    height: 80px;
+    border-radius: 100%;
+    color: rgb(255, 0, 13);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+}
+
+.carousel-item img {
+    height: 400px;
+}
+
+
+.price-label .special-price {
+    color: red;
+    font-size: 18px;
+    font-weight: 600;
+    margin-top: 5px;
+}
+
+.price-label .special-price .discount-percent {
+    background-color: rgb(209, 0, 0);
+    color: #fff;
+    padding: 2px;
+}
+
+.price-label .old-price {
+    color: rgb(182, 169, 169);
+    text-decoration: line-through;
+}
+
+.flash-sale {
+    margin-top: 20px;
+    background-color: white;
+    height: 50px;
+    width: 99%;
+    border-radius: 5px;
+}
+
+.flash-sale .title {
+    font-size: 25px;
+    font-weight: 700;
+    color: rgb(255, 0, 0);
+    margin-top: 5px;
+    margin-left: 15px;
+}
+
+.flash-sale .title-sp {
+    font-size: 18px;
+    font-weight: 600;
+    color: red;
+    margin-top: 12px;
+    margin-left: 15px;
+}
+
+.more {
+    display: flex;
+    justify-content: center;
+}
+
+.more a {
+    margin-bottom: 15px;
+}
+
+.more a button {
+    background-color: white;
+    border: 2px solid #C92127;
+    border-radius: 5px;
+    padding: 10px 40px;
+    color: #C92127;
+    font-weight: 600;
+    font-size: 14px;
+}
+/* END */
+
+/* Footer */
+.footer {
+    background-color: rgb(255, 0, 0);
+    color: white;
+    text-align: center;
+    position: relative;
+    width: 100%;
+    margin-bottom: 0px;
+}
+
+.footer p {
+    margin-bottom: 0px;
+}
+/* END */
+
+
+
